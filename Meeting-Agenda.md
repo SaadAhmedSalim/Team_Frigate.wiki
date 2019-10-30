@@ -3,7 +3,7 @@ Meeting Agenda
 Date/Location: 30-October-2019 at 11:30 at Niazi’s House
 Attendees: Saad Ahmed Salim (Sa), Niazi Mahrab (NM), Mahabub Alam (MA)
 Start Time : 11.30 Am
-Finish Time: 
+Finish Time: 12.40 pm
 
 Information Updates/Reminders
 
