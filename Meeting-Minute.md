@@ -12,6 +12,7 @@ Decisions
 * We will use phpUnit as unit testing tool.
 * We will use LaRecipe as our documentation tool.
 * We will try to follow this plan throughout our project.
+
 Actions
 =======
 * Action-1: For this two weeks we will do the front-end of home page.
