@@ -1,0 +1,1 @@
+In general, code should be clean, concise and readable. Python is a great introduction to best coding practices for Python.
