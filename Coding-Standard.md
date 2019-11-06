@@ -1,1 +1,1 @@
-In general, code should be clean, concise and readable. Python is a great introduction to best coding practices for Python. Our project coding standard will follow "Python" style.
+In general, code should be clean, concise and readable. Python is a great introduction to the best coding practices for Python. So, our project coding standard will follow "Python" style.
