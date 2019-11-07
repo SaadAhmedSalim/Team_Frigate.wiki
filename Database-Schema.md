@@ -1,0 +1,1 @@
+![](https://github.com/SaadAhmedSalim/Team_Frigate/blob/master/Database_Schema.pdf)
