@@ -1,1 +1,1 @@
-![](https://github.com/SaadAhmedSalim/Team_Frigate/blob/master/Database_Schema.pdf)
+![](https://github.com/SaadAhmedSalim/Team_Frigate/blob/master/Database%20Schema.png)
