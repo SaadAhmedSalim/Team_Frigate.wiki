@@ -1,0 +1,1 @@
+[Use Case](https://github.com/SaadAhmedSalim/Team_Frigate/blob/ba9bf9a3d69adbcd280576f8bef1f27046906c94/Use%20Case.docx)
