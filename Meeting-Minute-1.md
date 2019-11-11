@@ -1,29 +1,31 @@
-Date/Location: 30-October-2019, Niazi’s home
+[Meeting Minute 1](Meeting_Minute1.docx)
 
-Attendees: (SA),(NM),(MA)
 
-Start Time: 11.30 a.m.
+ Date/Location: 30-October-2019, Niazi’s home
 
-End Time: 1.00 p.m.
+ Attendees: (SA),(NM),(MA)
 
-Decisions
-=========
-* We will use html, CSS, JavaScript for our coding.
-* We will use Django as framework.
-* We will use python for our coding standard.
-* We will use Django library as unit testing tool. Because it has own running and testing tools such as tox , docker, JavaScript etc.
-* We will use adminDocs as our documentation tool.
-* We will try to follow this plan throughout our project.
+ Start Time: 11.30 a.m.
+
+ End Time: 1.00 p.m.
+
+ Decisions
+ =========
+
+*  	Every body has to create an account in github, trello, slack.
+*  	One member will create repository in github.
+*  	One member will create trello board and slack workspace and add others.
+*  	Team will decide which language will be preferable for the project.
 
 Actions
 =======
-* Action-1: For this two weeks we will do the front-end of home page.
-* Action-2: For this two weeks we will do the front-end of view lists. 
-* Action-3: For this one week we will do the database schema.
-* Action-4: For this one week we will do the er diagram.
-* Action-5: For this one week we will create model.
-* Action-6: For this two weeks we will insert information into the database tables.
-* Action-7: For this two weeks we will try to implement search.
+* Action-1: In one or days, every body must have an account in github, trello and slack.
+* Action-2: For this one week, one must create repository and add others.
+* Action-3: For this one week, one must create trello board with details and add others.
+* Action-4: For this one week, one must create different channels with details and add others.
+* Action-5: For this two weeks, two members will search and check coding standard and work with it.
+* Action-6: For this two weeks, two members will check documentation tools and discuss with others about the source code of the documentation tools.
+
 
 
 
@@ -38,6 +40,6 @@ Actions
 
  Action-3,4-----	MA------07/11/2019
 
- Action-5,6,7----SA,NM------01/11/2019
+ Action-5,6----SA,NM------01/11/2019
 
 
