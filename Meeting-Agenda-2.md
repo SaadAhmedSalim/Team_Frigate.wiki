@@ -1,4 +1,5 @@
- # Meeting Agenda 02
+[Meeting Agenda 02](https://github.com/SaadAhmedSalim/Team_Frigate/blob/master/Meeting%20Agenda%2002.docx)
+# Meeting Agenda 02
 
 Date/Location: 12-November-2019 at 11:30 at _NSU Library_
 
@@ -45,4 +46,3 @@ Attendees: Saad Ahmed Salim (Sa), Niazi Mahrab (NM), Mahabub Alam (MA)
 
 •	Use trello and slack to follow up due dates.
 
-[Meeting Agenda 02](Meeting Agenda 02.docx)
