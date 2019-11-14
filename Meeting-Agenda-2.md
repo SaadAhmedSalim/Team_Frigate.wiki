@@ -44,3 +44,5 @@ Attendees: Saad Ahmed Salim (Sa), Niazi Mahrab (NM), Mahabub Alam (MA)
 •	Assign everyone with 2/3 functions to generalize the method.
 
 •	Use trello and slack to follow up due dates.
+
+[Meeting Agenda 02](Meeting Agenda 02.docx)
