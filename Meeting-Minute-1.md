@@ -34,12 +34,12 @@ Actions
 
  Action	       Allocated team member(s)	    deadline
 
- Action-1,5-----	SA,NM------01/11/2019
+ Action-1,5-----	SA,NM------01/11/2019 (Done)
 
- Action-2-------	MA,NM------01/11/2019
+ Action-2-------	MA,NM------01/11/2019 (Done)
+ 
+ Action-3,4-----	MA------01/11/2019 (Done)
 
- Action-3,4-----	MA------07/11/2019
-
- Action-5,6----SA,NM------01/11/2019
+ Action-5,6----SA,NM------07/11/2019 (Done)
 
 
