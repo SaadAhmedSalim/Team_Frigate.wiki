@@ -143,7 +143,9 @@ Conventions for writing good documentation strings (a.k.a. "docstrings") are imm
 
 Names that are visible to the user as public parts of the API should follow conventions that reflect usage rather than implementation.
 
+* **CapitalizedWords (or CapWords, or CamelCase -- so named because of the bumpy look of its letters [4]). This is also sometimes known as StudlyCaps.**
 
+Note: When using acronyms in CapWords, capitalize all the letters of the acronym. Thus HTTPServerError is better than HttpServerError.
 
 ### Names to Avoid
 
