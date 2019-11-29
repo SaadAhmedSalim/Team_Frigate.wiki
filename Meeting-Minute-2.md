@@ -45,7 +45,7 @@ Coding standard	SA,MA	Done 7-11-19
 
 Framework	MA,NM	Done 7-11-19
 
-Git conflict study	SA,NM,MA	Doing 15-11-19
+Git conflict study	SA,NM,MA	Done 15-11-19
 
 
 
