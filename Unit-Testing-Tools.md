@@ -13,4 +13,3 @@ If we want to specify the test module name then
 
      where users is a module of our project.
 
-Rest of the details are in 
