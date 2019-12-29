@@ -40,6 +40,57 @@ If It's not working , then
 
 Your file will be uploaded .....
 
+**For Branch :**
+     git checkout saad
+
+_// it will switched to saad branch_
+
+     git pull origin master
+
+_// it will fetch all data from master_
+
+     git add .
+
+_// it will add all folder, file if you want to specify the file then _
+	_git add "file-name with extensions "_
+
+     git commit -m ""
+
+     git checkout master
+
+_// it will switch to master_
+
+     git merge saad
+
+_// it will merge with master_
+
+     git push -u origin master
+
+_// it will push all unspecified file and folder to the master_
+
+
+Again  ...
+
+**If there is an existence branch then **
+
+	git branch
+
+**If you want to open a branch **
+
+        git branch <name>
+
+_example : git branch saad _
+
+_// saad will be created as a branch_
+
+        git status 
+
+_// it will check updates _
+
+
+ 
+
+
 Also to know git command check out this link 
 
 https://github.com/joshnh/Git-Commands
